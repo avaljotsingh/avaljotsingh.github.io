@@ -15,6 +15,10 @@
   url: https://etaps.org/2026/conferences/esop/
   color: "#34689e"
 
+"TPSA @ POPL":
+  url: https://popl27.sigplan.org/
+  color: "#6a92c4"
+
 "SAS":
   url: https://sas2024.github.io/
   color: "#4a7fb5"

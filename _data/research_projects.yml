@@ -20,9 +20,12 @@ fm_for_ai:
       venue: "Under review"
       github: "https://github.com/uiuc-focal-lab/constraintflow"
       img: "assets/img/neuton.png"
-    - title: "PromptFlow"
-      description: "PromptFlow develops principled methods for KV cache eviction and memory management, tailored to the long-horizon, multi-step execution patterns of LLM-based agentic workflows."
-      venue: "Ongoing"
+    - title: "Scepter"
+      description: "Scepter makes abstract interpretation of neural networks fast and scalable. It separates the structural computation of an analysis from its numerical evaluation, emitting a reusable tensor program that can be compiled and memory-planned once and then run with different weights and input regions, while provably computing the same bounds as the general interpreter. It scales certifiers like DeepPoly to networks such as ResNet50 and VGG-16."
+      url: "https://arxiv.org/abs/2611.33259"
+      venue: "Preprint"
+      github: "https://github.com/uiuc-focal-lab/constraintflow"
+      img: "assets/img/scepter.png"
 
 # AI for Formal Methods
 ai_for_fm:
