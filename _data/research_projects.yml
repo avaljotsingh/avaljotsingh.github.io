@@ -7,6 +7,7 @@ fm_for_ai:
       url: "https://link.springer.com/chapter/10.1007/978-3-031-74776-2_16"
       venue: "SAS 2024"
       github: "https://github.com/uiuc-focal-lab/constraintflow"
+      website: "https://constraintflow.github.io/"
       img: "assets/img/constraintflow.png"
     - title: "ProveSound"
       description: "ProveSound automatically verifies the soundness of neural network certifiers written in ConstraintFlow. It checks that a certifier implementation correctly over-approximates the concrete neural network semantics, providing formal guarantees about the correctness of certification algorithms."

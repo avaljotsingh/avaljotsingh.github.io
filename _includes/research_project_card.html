@@ -28,6 +28,10 @@
           {%- if project.url -%}<span class="mx-1">·</span>{%- endif -%}
           <a href="{{ project.github }}" class="card-link" target="_blank" rel="noopener noreferrer">GitHub</a>
           {%- endif -%}
+          {%- if project.website -%}
+          {%- if project.url or project.github -%}<span class="mx-1">·</span>{%- endif -%}
+          <a href="{{ project.website }}" class="card-link" target="_blank" rel="noopener noreferrer">Website</a>
+          {%- endif -%}
         </div>
       </div>
     </div>
